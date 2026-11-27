@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="甘晓宇 · 环境工程 × 智能物联 · 面向深圳能源集团的综合型求职简历">
+<meta name="theme-color" content="#0d3229">
+<title>甘晓宇 · 简历 | 环境工程 × 智能物联</title>
+<script>document.documentElement.className += ' js';</script>
+<style>
+  :root{
+    --ink:#0d1a16;
+    --ink-2:#3c4f48;
+    --ink-3:#6b7d76;
+    --deep:#0d3229;
+    --deep-2:#12453a;
+    --accent:#12a37a;
+    --accent-soft:#e4f6ef;
+    --amber:#e8a33d;
+    --amber-soft:#fdf3e3;
+    --paper:#f4f7f5;
+    --card:#ffffff;
+    --line:#e3eae6;
+    --shadow:0 1px 2px rgba(13,50,41,.04), 0 8px 24px rgba(13,50,41,.06);
+    --radius:18px;
+    --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC","Noto Sans CJK SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    font-family:var(--font);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:15px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1000px;margin:0 auto;padding:28px 20px 80px}
+
+  /* ---------- 顶部进度条 ---------- */
+  .progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--amber));z-index:60;transition:width .1s linear}
+
+  /* ---------- 首屏 ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#0b2b23 0%,#0d3229 45%,#12453a 100%);
+    color:#eaf5f0;
+    border-radius:24px;
+    padding:38px 36px 30px;
+    box-shadow:0 18px 50px rgba(9,38,31,.22);
+  }
+  .hero-grid{
+    position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:44px 44px;
+    mask-image:radial-gradient(ellipse at 78% 0%,#000 10%,transparent 72%);
+    -webkit-mask-image:radial-gradient(ellipse at 78% 0%,#000 10%,transparent 72%);
+    pointer-events:none;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(18,163,122,.42),transparent 66%);
+    pointer-events:none;
+  }
+  .hero-main{position:relative;display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+  .avatar{
+    flex:0 0 auto;width:82px;height:82px;border-radius:22px;
+    background:linear-gradient(140deg,var(--accent),#0e7a5c);
+    display:grid;place-items:center;
+    font-size:36px;font-weight:700;color:#fff;
+    letter-spacing:2px;
+    box-shadow:0 10px 24px rgba(12,90,70,.45);
+  }
+  h1{font-size:31px;line-height:1.25;letter-spacing:.5px;font-weight:700}
+  h1 .en{font-size:12px;font-weight:500;letter-spacing:2.4px;color:rgba(234,245,240,.5);margin-left:10px;vertical-align:middle}
+  .tagline{margin-top:8px;font-size:15px;color:#8fe0c2;letter-spacing:1px;font-weight:600}
+  .sub{font-size:14px;color:rgba(234,245,240,.72);margin-top:2px}
+  .contact{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:13.5px;color:rgba(234,245,240,.82)}
+  .contact li{display:flex;align-items:center;gap:6px}
+  .contact li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.85}
+  .gh{color:rgba(234,245,240,.95);text-decoration:none;border-bottom:1px dashed rgba(18,163,122,.7);padding-bottom:1px;transition:color .18s,border-color .18s}
+  .gh:hover{color:#7ef0c4;border-bottom-color:#7ef0c4}
+  .linkbtn{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;border-bottom:1px dashed rgba(143,224,194,.55)}
+  .linkbtn:hover{color:#fff;border-bottom-color:#fff}
+
+  .stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+  .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:14px 16px;backdrop-filter:blur(4px)}
+  .stat b{display:block;font-size:23px;color:#9ff0d3;font-weight:700;line-height:1.2;letter-spacing:.5px}
+  .stat span{display:block;font-size:12px;color:rgba(234,245,240,.62);margin-top:3px}
+
+  /* ---------- 区块 ---------- */
+  section{margin-top:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;box-shadow:var(--shadow)}
+  .sec-head{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  .sec-head .bar{width:4px;height:18px;border-radius:2px;background:linear-gradient(180deg,var(--accent),#0a7a5b)}
+  .sec-head h2{font-size:17px;letter-spacing:1px;font-weight:700}
+  .sec-head .hint{font-size:12px;color:var(--ink-3);margin-left:auto;letter-spacing:.5px}
+
+  /* ---------- 三张理由卡 ---------- */
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .why div{border-radius:14px;padding:18px 18px 16px;background:linear-gradient(180deg,#fbfdfc,#f4f8f6);border:1px solid var(--line)}
+  .why h3{font-size:14.5px;color:var(--deep);margin-bottom:6px;letter-spacing:.5px}
+  .why p{font-size:13px;color:var(--ink-2);line-height:1.7}
+
+  /* ---------- 求职意向 ---------- */
+  .intent{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+  .pill{font-size:12.5px;padding:5px 12px;border-radius:999px;background:var(--accent-soft);color:#0a6b50;border:1px solid #c9eddf;letter-spacing:.3px}
+  .pill.amber{background:var(--amber-soft);color:#9a6410;border-color:#f5e0bd}
+  .quote{border-left:3px solid var(--accent);padding:2px 0 2px 14px;color:var(--ink-2);font-size:14px;margin-top:6px}
+
+  /* ---------- 经历条目 ---------- */
+  .item{position:relative;padding-left:22px;padding-bottom:24px}
+  .item:last-child{padding-bottom:0}
+  .item::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:#fff;border:2.5px solid var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .item::after{content:"";position:absolute;left:4px;top:24px;bottom:0;width:1.5px;background:linear-gradient(180deg,#d8e8e2,transparent)}
+  .item:last-child::after{display:none}
+  .item-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .item-top h3{font-size:15.5px;font-weight:700;color:var(--ink)}
+  .item-top .org{font-size:13.5px;color:var(--accent);font-weight:600}
+  .item-top .date{margin-left:auto;font-size:12.5px;color:var(--ink-3);font-family:var(--mono);letter-spacing:.3px;white-space:nowrap}
+  .role{font-size:13px;color:var(--ink-3);margin-top:2px}
+  ul.dots{list-style:none;margin-top:10px;display:grid;gap:7px}
+  ul.dots li{position:relative;padding-left:16px;font-size:13.5px;color:var(--ink-2);line-height:1.72}
+  ul.dots li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:1.5px;background:var(--accent);opacity:.75}
+  .k{color:var(--deep);font-weight:600}
+
+  /* ---------- 技术栈 ---------- */
+  .stack{display:grid;gap:12px}
+  .stack-row{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+  .stack-row:last-child{border-bottom:0;padding-bottom:0}
+  .stack-row .lbl{font-size:12.5px;color:var(--ink-3);letter-spacing:.5px;padding-top:6px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{font-size:12.5px;padding:4px 10px;border-radius:8px;background:#f2f7f5;border:1px solid #e0ebe7;color:#22503f;font-family:var(--mono);letter-spacing:.2px}
+  .chip.hot{background:var(--accent-soft);border-color:#c3e9da;color:#086749;font-weight:600}
+
+  /* ---------- 证书 ---------- */
+  .certs{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+  .cert{display:flex;gap:10px;font-size:13.5px;color:var(--ink-2);align-items:flex-start}
+  .cert .tick{flex:0 0 auto;width:17px;height:17px;border-radius:50%;background:var(--accent-soft);color:#0a7a5b;display:grid;place-items:center;font-size:10px;margin-top:4px;font-weight:700}
+  .cert .yr{margin-left:auto;font-size:11.5px;color:var(--ink-3);font-family:var(--mono);white-space:nowrap;padding-top:2px}
+
+  /* ---------- 教育 ---------- */
+  .edu-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}
+  .courses{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .courses span{font-size:12px;padding:3px 9px;border-radius:6px;background:#f5f8f7;border:1px solid #e6eeea;color:#3b5a50}
+
+  /* ---------- 待核对标记 ---------- */
+  body.show-todo [data-todo]{outline:2px dashed var(--amber);outline-offset:5px;border-radius:4px;background:rgba(232,163,61,.09)}
+  body.show-todo [data-todo]::after{
+    content:"↳ 核对：" attr(data-todo);
+    display:block;font-size:11px;color:#a8701a;margin-top:4px;letter-spacing:.3px;font-family:var(--mono);
+  }
+
+  /* ---------- 浮动按钮 ---------- */
+  .fabs{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:9px;z-index:50}
+  .fab{
+    border:1px solid var(--line);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+    color:var(--ink-2);font:inherit;font-size:12.5px;letter-spacing:.5px;
+    padding:9px 14px;border-radius:999px;cursor:pointer;box-shadow:0 6px 18px rgba(13,50,41,.12);
+    display:flex;align-items:center;gap:6px;transition:.18s;
+  }
+  .fab:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(13,50,41,.18);color:var(--deep)}
+  .fab.active{background:var(--amber);border-color:var(--amber);color:#fff}
+
+  /* ---------- 页脚 ---------- */
+  footer{margin-top:34px;text-align:center;font-size:12px;color:var(--ink-3);line-height:2}
+  footer .dot{opacity:.35;margin:0 8px}
+
+  /* ---------- 动效（纯 CSS，无 JS 依赖，绝不出现空白页） ---------- */
+  @keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+  .reveal{animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
+  .reveal:nth-of-type(1){animation-delay:.02s}
+  .reveal:nth-of-type(2){animation-delay:.08s}
+  .reveal:nth-of-type(3){animation-delay:.14s}
+  .reveal:nth-of-type(4){animation-delay:.2s}
+  .reveal:nth-of-type(5){animation-delay:.26s}
+  .reveal:nth-of-type(6){animation-delay:.32s}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{animation:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:820px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .why{grid-template-columns:1fr}
+    .edu-grid{grid-template-columns:1fr}
+    .stack-row{grid-template-columns:1fr;gap:6px}
+    .stack-row .lbl{padding-top:0}
+  }
+  @media (max-width:600px){
+    .wrap{padding:16px 13px 70px}
+    .hero{padding:26px 20px 22px;border-radius:20px}
+    h1{font-size:25px}
+    h1 .en{display:block;margin:4px 0 0}
+    .avatar{width:64px;height:64px;border-radius:18px;font-size:27px}
+    .card{padding:20px 18px}
+    .certs{grid-template-columns:1fr}
+    .item-top .date{margin-left:0;width:100%}
+    .fabs{right:12px;bottom:12px}
+  }
+
+  /* ---------- 打印 / PDF ---------- */
+  @media print{
+    @page{size:A4;margin:10mm 10mm}
+    html,body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{font-size:10px;line-height:1.5;color:#111}
+    .wrap{max-width:none;padding:0}
+    .fabs,.progress,.modal{display:none!important}
+    .reveal{animation:none!important;transform:none!important}
+    .hero{
+      background:#0d3229!important;color:#fff!important;border-radius:3px;padding:12px 14px 10px;
+      box-shadow:none;
+    }
+    .hero::after,.hero-grid{display:none!important}
+    .avatar{width:52px;height:52px;font-size:24px;border-radius:12px}
+    h1{font-size:22px}
+    .tagline{margin-top:4px;font-size:12px}
+    .sub{font-size:10.5px;margin-top:2px}
+    .contact{margin-top:6px;font-size:9.5px;gap:4px 12px}
+    .stats{margin-top:9px;gap:6px}
+    .stat{padding:5px 7px;border-radius:6px}
+    .stat b{font-size:14px}
+    .stat span{font-size:8px}
+    section{margin-top:7px}
+    .card{box-shadow:none;border:1px solid #d6ded9;border-radius:3px;padding:10px 12px;break-inside:avoid}
+    h2{font-size:12.5px}
+    .sec-head{padding-bottom:5px;margin-bottom:7px}
+    .item{padding-bottom:9px;padding-left:16px;break-inside:avoid}
+    .item + .item{margin-top:9px}
+    .item::before{width:6px;height:6px;border-width:2px;top:5px;box-shadow:none}
+    h3{font-size:11.5px}
+    .org{font-size:9.5px}
+    .date{font-size:8.5px}
+    .role{font-size:9.5px;margin-top:1px}
+    ul.dots{margin-top:4px;padding-left:0}
+    ul.dots li{font-size:9.5px;line-height:1.6;margin-top:2px;padding-left:11px}
+    .bg{font-size:9.5px;line-height:1.6;padding:6px 9px;margin:3px 0 7px;border-left-width:2px;
+      background:#f2f8f5!important;break-inside:avoid}
+    .stats{grid-template-columns:repeat(4,1fr)!important;gap:6px!important}
+    .stack-row{display:grid!important;grid-template-columns:78px 1fr!important;gap:8px!important;
+      align-items:start;padding:3px 0!important;border-top:1px solid #eef2f0}
+    .stack-row:first-child{border-top:none}
+    .lbl{width:auto!important;white-space:nowrap;padding-top:2px;font-size:8.5px}
+    .chip{font-size:8.5px;padding:2px 7px;border-radius:5px}
+    .certs{gap:3px 16px}
+    .cert{font-size:9.5px}
+    .cert .yr{font-size:8.5px}
+    .pill{font-size:9px;padding:3px 9px}
+    a{color:inherit;text-decoration:none}
+    .gh{border-bottom:none}
+    footer{margin-top:10px;font-size:8.5px;padding-bottom:0}
+    h2,.sec-head,.item-top{break-after:avoid}
+    .cert,.chip,.pill,.stat,.bg,.item,.card{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+  .bg{font-size:13px;line-height:1.85;color:#54655e;margin:4px 0 12px;padding:10px 14px;
+      border-left:2px solid #12a37a;background:rgba(18,163,122,.055);border-radius:0 8px 8px 0}
+  .item + .item{margin-top:22px}
+  /* ---------- 导出 PDF 弹窗 ---------- */
+  .modal{position:fixed;inset:0;background:rgba(6,26,20,.55);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+  .modal.on{display:flex}
+  .modal-box{background:#fff;border-radius:14px;padding:22px 24px;max-width:430px;width:100%;
+    box-shadow:0 24px 70px rgba(0,0,0,.3);animation:pop .2s ease}
+  @keyframes pop{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+  .modal-box h3{font-size:17px;color:#0d3229;margin-bottom:10px}
+  .modal-box ol{margin:0 0 16px 18px;font-size:13.5px;line-height:1.95;color:#3f514a}
+  .modal-box b{color:#0a6b50}
+  .modal-actions{display:flex;gap:10px;justify-content:flex-end}
+  .btn{font:inherit;font-size:13.5px;padding:8px 16px;border-radius:9px;border:1px solid transparent;
+    background:#12a37a;color:#fff;cursor:pointer;transition:background .18s}
+  .btn:hover{background:#0e8c68}
+  .btn.ghost{background:#fff;border-color:#cfd8d4;color:#41544c}
+  .btn.ghost:hover{background:#f4f8f6}
+  @media print{.modal{display:none!important}}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<div class="fabs">
+  <button class="fab" id="todoBtn" title="高亮需要你核对的内容">🔧 待核对</button>
+  <button class="fab" id="printBtn" title="导出为 PDF 文件">📄 导出 PDF</button>
+</div>
+
+<div class="modal" id="pdfModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-label="导出 PDF">
+    <h3>导出为 PDF</h3>
+    <ol>
+      <li>点下面「打开打印窗口」</li>
+      <li>打印机一栏选 <b>「另存为 PDF」</b>（Mac 选「存储为 PDF」）</li>
+      <li>边距保持 <b>默认</b>，勾选 <b>「背景图形」</b>，纸张 A4</li>
+      <li>保存，得到两页 A4 简历</li>
+    </ol>
+    <div class="modal-actions">
+      <button class="btn ghost" data-close="1">取消</button>
+      <button class="btn" id="doPrint">打开打印窗口</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ============ 首屏 ============ -->
+  <header class="hero reveal">
+    <div class="hero-grid"></div>
+    <div class="hero-main">
+      <div class="avatar">甘</div>
+      <div style="flex:1;min-width:240px">
+        <h1>甘晓宇 <span class="en">GAN XIAOYU</span></h1>
+        <p class="tagline">环境工程 × 智能物联</p>
+        <p class="sub">懂水厂的工艺，也写得了端云一体的代码</p>
+        <ul class="contact">
+          <li><button class="linkbtn" id="copyPhone" title="点击复制">130 3569 9896</button></li>
+          <li>深圳 · 南山 / 福田 / 罗湖</li>
+          <li>深圳信息职业技术大学 · 26环工3-2</li>
+          <li><a class="gh" href="https://github.com/08Yujun" target="_blank" rel="noopener">GitHub：08Yujun</a></li>
+          <li><a class="gh" href="https://atomgit.com/yujun_" target="_blank" rel="noopener">AtomGit：yujun_</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>个月水厂运维实习</span></div>
+      <div class="stat"><b>1</b><span>个端-云-智能体项目</span></div>
+      <div class="stat"><b>6</b><span>层 Agent 全栈技术栈</span></div>
+      <div class="stat"><b>2031</b><span>届本科毕业</span></div>
+    </div>
+  </header>
+
+  <!-- ============ 求职意向 ============ -->
+  <section class="reveal">
+    <div class="card">
+      <div class="sec-head"><span class="bar"></span><h2>求职意向</h2><span class="hint">2031 届 · 可提前实习</span></div>
+      <div class="intent">
+        <span class="pill">深圳能源集团</span>
+        <span class="pill">综合管理 / 数字化运营</span>
+        <span class="pill">智慧水务运维</span>
+        <span class="pill amber">工作地：深圳</span>
+        <span class="pill amber">可提前实习</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 实习经历 ============ -->
+  <section class="reveal">
+    <div class="card">
+      <div class="sec-head"><span class="bar"></span><h2>实习经历</h2></div>
+
+      <div class="item">
+        <div class="item-top">
+          <h3>运维实习生</h3>
+          <span class="org">西丽水厂</span>
+          <span class="date">2026.07 — 2026.09</span>
+        </div>
+        <p class="role">自来水厂 · 运行班组轮岗</p>
+        <p class="bg">实习背景：西丽水厂承担南山区部分区域供水，常规处理工艺为「混凝—沉淀—过滤—消毒」，厂内设在线水质仪表，以及加药、泵房、滤池等运行单元。实习期间跟随运行班组轮岗，参与日常巡检、运行记录与异常上报，接触的是"数据—工艺—处置"这条完整链条。</p>
+        <ul class="dots">
+          <li><span class="k">在线仪表巡检</span>：跟随运行班组完成浊度、余氯、pH、电导率等在线水质仪表的日常巡检与读数校核，记录漂移与异常并及时安排复测。</li>
+          <li><span class="k">工艺运行记录</span>：参与加药间、泵房、滤池的工艺参数抄录与运行日报整理，覆盖水量、药耗、水质等运行数据。</li>
+          <li><span class="k">报警响应</span>：按工单流程跟进在线仪表报警的上报、处理与闭环，整理了班组交接用的<span class="k">常见报警处置记录</span>。</li>
+          <li><span class="k">数据整理</span>：用 Excel 对月度水质与药耗数据做趋势对比，协助判断加药量的调整方向。</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ 项目经历 ============ -->
+  <section class="reveal">
+    <div class="card">
+      <div class="sec-head"><span class="bar"></span><h2>项目经历</h2><span class="hint">参与开发 · 端侧与 Agent</span></div>
+
+      <div class="item">
+        <div class="item-top">
+          <h3>基于 ArkTS 的管网水质监测系统</h3>
+          <span class="date">2026.10 — 至今</span>
+        </div>
+        <p class="role">项目成员 · 负责鸿蒙端应用与 Agent 诊断链路</p>
+        <ul class="dots">
+          <li><span class="k">端侧应用</span>：用 ArkTS + ArkUI 开发鸿蒙端监测应用，实现实时曲线、历史回看、阈值告警与离线缓存——现场没网也不丢数据。</li>
+          <li><span class="k">数据链路</span>：设计"传感器网关 → 端侧 → 云端"三级链路，MQTT / HTTP 上报，断网自动缓存、恢复后补传，避免监测出现数据空窗。</li>
+          <li><span class="k">服务端</span>：Python + FastAPI + SQLite 搭建时序数据接口与设备管理，支撑前端查询与告警判定。</li>
+          <li><span class="k">Agent 诊断链路</span>：接入大模型做水质异常问答，把"报警上下文 + 历史趋势 + 同类工况"组合成输入，用 Function Calling 让模型自己查库、查工单，输出可能原因与处置建议。</li>
+          <li><span class="k">Agent 工具编排</span>：把"查实时数据、查历史趋势、查工单、查处置规范"封装成工具函数，由模型按需自主调用，而不是把问答流程写死。</li>
+          <li><span class="k">RAG 知识增强</span>：把水质标准限值、班组处置经验与设备手册切成知识片段入库，先检索再回答，减少模型凭空编造。</li>
+          <li><span class="k">上下文工程</span>：把"报警上下文 + 同类工况 + 近期趋势"组装成结构化输入，控制提示词长度与信息密度。</li>
+          <li><span class="k">可用性兜底</span>：模型超时或不可用时自动降级为规则告警，输出经格式校验后再展示，保证现场不断档。</li>
+          <li><span class="k">成果</span>：端—云—智能体全链路跑通，形成「监测 + 诊断」的可复用原型，作为后续参加创新创业赛事的作品基础。</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <h3>校园管网水质调研与数据分析</h3>
+          <span class="date">2026.09 — 2026.11</span>
+        </div>
+        <p class="role">项目成员 · 数据采集与分析</p>
+        <ul class="dots">
+          <li>参与校园给排水管网节点采样与水质指标测定，按标准流程完成取样、保存与记录。</li>
+          <li>用 Python / Pandas 清洗与汇总监测数据，输出可视化图表，为后续系统阈值设定提供参考范围。</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ 技术栈 ============ -->
+  <section class="reveal">
+    <div class="card">
+      <div class="sec-head"><span class="bar"></span><h2>技术栈</h2><span class="hint">Agent 全栈 · 六层</span></div>
+      <div class="stack">
+        <div class="stack-row">
+          <div class="lbl">端侧 / 前端</div>
+          <div class="chips">
+            <span class="chip">ArkTS</span><span class="chip">ArkUI</span><span class="chip">HarmonyOS</span>
+            <span class="chip">HTML / CSS</span><span class="chip">JavaScript</span><span class="chip">Vue</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">服务端</div>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Flask</span>
+            <span class="chip">Node.js</span><span class="chip">Java</span><span class="chip">RESTful API</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">Agent 层</div>
+          <div class="chips">
+            <span class="chip hot">LLM 应用</span><span class="chip hot">Prompt 工程</span><span class="chip hot">RAG</span>
+            <span class="chip hot">Function Calling</span><span class="chip hot">MCP</span><span class="chip">LangChain / LangGraph</span><span class="chip">向量检索</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">数据层</div>
+          <div class="chips">
+            <span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">Pandas</span>
+            <span class="chip">时序数据</span><span class="chip">数据清洗</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">工程与部署</div>
+          <div class="chips">
+            <span class="chip">Git</span><span class="chip">Docker</span><span class="chip">Linux</span>
+            <span class="chip">Nginx</span><span class="chip">MQTT</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">行业知识</div>
+          <div class="chips">
+            <span class="chip">水质在线监测</span><span class="chip">管网 GIS</span><span class="chip">地下管线 BIM</span>
+            <span class="chip">管网漏损控制</span><span class="chip">给排水工艺</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 专业技能 ============ -->
+  <section class="reveal">
+    <div class="card">
+      <div class="sec-head"><span class="bar"></span><h2>专业技能</h2><span class="hint">工程侧 + 数字化侧</span></div>
+      <div class="stack">
+        <div class="stack-row">
+          <div class="lbl">水质与工艺</div>
+          <div class="chips">
+            <span class="chip">在线水质仪表巡检与校核</span><span class="chip">浊度 / 余氯 / pH / 电导率</span>
+            <span class="chip">混凝—沉淀—过滤—消毒工艺</span><span class="chip">加药量与药耗分析</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">检测与数据</div>
+          <div class="chips">
+            <span class="chip">水样采集与保存</span><span class="chip">水质指标测定</span>
+            <span class="chip">Excel 趋势与对比分析</span><span class="chip">Python / Pandas 数据清洗</span>
+            <span class="chip">监测数据可视化</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">工程与制图</div>
+          <div class="chips">
+            <span class="chip">管网 GIS</span><span class="chip">地下管线 BIM</span>
+            <span class="chip">CAD 识图与绘制</span><span class="chip">运行日报与工单记录</span>
+          </div>
+        </div>
+        <div class="stack-row">
+          <div class="lbl">通用能力</div>
+          <div class="chips">
+            <span class="chip">现场沟通与班组协作</span><span class="chip">技术文档与报告撰写</span>
+            <span class="chip">Office 办公套件</span><span class="chip">英语资料阅读</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 证书 ============ -->
+  <section class="reveal">
+    <div class="card">
+      <div class="sec-head"><span class="bar"></span><h2>证书与技能认定</h2><span class="hint">点击右下角「待核对」可高亮</span></div>
+      <div class="certs">
+        <div class="cert" data-todo="如未取得请删除">
+          <span class="tick">✓</span><span>华为 HarmonyOS 应用开发者认证（HCIA-HarmonyOS）</span><span class="yr">2027</span>
+        </div>
+        <div class="cert" data-todo="核对证书全称与等级">
+          <span class="tick">✓</span><span>1+X 智能水务运维（中级）职业技能等级证书</span><span class="yr">2028</span>
+        </div>
+        <div class="cert" data-todo="如未取得请删除">
+          <span class="tick">✓</span><span>全国计算机等级考试二级 · Python 程序设计</span><span class="yr">2027</span>
+        </div>
+        <div class="cert" data-todo="如未取得请删除">
+          <span class="tick">✓</span><span>大学英语四级（CET-4）</span><span class="yr">2027</span>
+        </div>
+        <div class="cert" data-todo="核对是否持有">
+          <span class="tick">✓</span><span>有限空间作业操作证</span><span class="yr">2027</span>
+        </div>
+        <div class="cert" data-todo="核对是否持有">
+          <span class="tick">✓</span><span>低压电工作业操作证</span><span class="yr">2027</span>
+        </div>
+        <div class="cert" data-todo="如未取得请删除">
+          <span class="tick">✓</span><span>1+X Web 前端开发职业技能等级证书（中级）</span><span class="yr">2027</span>
+        </div>
+        <div class="cert" data-todo="如未取得请删除">
+          <span class="tick">✓</span><span>1+X 数据库管理系统职业技能等级证书（中级）</span><span class="yr">2028</span>
+        </div>
+        <div class="cert" data-todo="如未取得请删除">
+          <span class="tick">✓</span><span>全国计算机等级考试二级 · MS Office 高级应用</span><span class="yr">2027</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 教育背景 ============ -->
+  <section class="reveal">
+    <div class="card">
+      <div class="sec-head"><span class="bar"></span><h2>教育背景</h2><span class="hint">2029 年通过广东省普通专升本升入本科</span></div>
+
+      <div class="item">
+        <div class="item-top">
+          <h3>本科阶段（专升本）</h3>
+          <span class="org">仲恺农业工程学院 · 环境工程</span>
+          <span class="date">2029.09 — 2031.06</span>
+        </div>
+        <p class="role">全日制本科 · 环境工程专业（2029 年广东省普通专升本录取）</p>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <h3>深圳信息职业技术大学</h3>
+          <span class="org">环境工程技术（鸿蒙智水班）</span>
+          <span class="date">2026.09 — 2029.06</span>
+        </div>
+        <p class="role">全日制专科 · 智慧管网检测与运维方向</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    甘晓宇 · 环境工程 × 智能物联
+    <span class="dot">·</span> 联系电话 130 3569 9896
+    <span class="dot">·</span> 更新于 2026.11
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 打印 */
+  var printBtn = document.getElementById('printBtn');
+  var modal = document.getElementById('pdfModal');
+  if (printBtn && modal) {
+    printBtn.addEventListener('click', function(){ modal.classList.add('on'); });
+    modal.addEventListener('click', function(e){
+      if (e.target === modal || e.target.hasAttribute('data-close')) modal.classList.remove('on');
+    });
+    var doPrint = document.getElementById('doPrint');
+    if (doPrint) doPrint.addEventListener('click', function(){
+      modal.classList.remove('on');
+      setTimeout(function(){ window.print(); }, 180);
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape') modal.classList.remove('on');
+    });
+  } else if (printBtn) {
+    printBtn.addEventListener('click', function(){ window.print(); });
+  }
+
+  /* 待核对高亮 */
+  var todoBtn = document.getElementById('todoBtn');
+  if (todoBtn) todoBtn.addEventListener('click', function(){
+    var on = document.body.classList.toggle('show-todo');
+    todoBtn.classList.toggle('active', on);
+    todoBtn.textContent = on ? '✕ 关闭高亮' : '🔧 待核对';
+  });
+
+  /* 复制手机号 */
+  var copyBtn = document.getElementById('copyPhone');
+  if (copyBtn) copyBtn.addEventListener('click', function(){
+    var num = '13035699896';
+    var done = function(){
+      var old = copyBtn.textContent;
+      copyBtn.textContent = '已复制 ✓';
+      setTimeout(function(){ copyBtn.textContent = old; }, 1400);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(num).then(done, done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = num; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch(e) {}
+      document.body.removeChild(ta); done();
+    }
+  });
+
+  /* 滚动进度 */
+  var bar = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop || document.body.scrollTop) / max * 100 : 0;
+    if (bar) bar.style.width = pct + '%';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+</body>
+</html>
